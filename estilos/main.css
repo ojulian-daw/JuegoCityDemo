@@ -1,0 +1,134 @@
+/* header */
+header{
+    padding: 8px 16px;
+}
+header h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+}
+header small{
+    font-family: sans-serif;
+    font-size: 0.9rem;
+}
+/* estilos del contenedor del menú */
+#contenedorMenu{
+    background-color: rgb(5, 5, 5);
+    padding: 24px;
+    width: 80%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+#contenedorMenu p{
+    color: rgb(245, 245, 245);
+    font-family: sans-serif;
+    font-size: 1rem;
+}
+/* botón de empezar */
+#startCity{
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 6px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+    background-color: rgb(52, 120, 31);
+    color: rgb(245, 245, 245);
+}
+#startCity:hover{
+    transform: translateY(-6px);
+}
+/* contenedor que contiene el contenedor del juego, sirve para centrar */
+.divCentra{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+/* imágenes */
+.showImages{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 2.5rem 1rem;
+}
+.showImages img{
+    border-radius: 8px;
+    width: 440px;
+    max-width: 90%;
+    height: auto;
+}
+/* footer */
+footer{
+    font-size: 1.05rem;
+    font-family: sans-serif;
+    margin-top: 3rem;
+    text-align: center;
+    padding: 1.4rem 2.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+.enlaceFoo{
+    text-decoration: none;
+    transition: text-decoration 0.4s ease;
+}
+.enlaceFoo:hover{
+    text-decoration: underline;
+}
+.infoJuego{
+    margin: 2.5rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-family: sans-serif;
+}
+.infoJuego div{
+    max-width: 50%;
+}
+.tablaControles{
+    border: 2px solid rgb(5, 5, 5);
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 1.1rem;
+    border-collapse: collapse;
+    max-width: 50%;
+}
+.tablaControles tr{
+    border: 1px solid rgb(5, 5, 5);
+}
+/* preguntas y respuestas */
+.contPreguntas{
+    width: 100%;
+    font-family: sans-serif;
+    margin: 2.5rem 1rem;
+    width: 70%;
+}
+.pregunta{
+    font-weight: 600;
+}
+.respuesta{
+    margin-top: 4px;
+}
+@media (max-width: 640px){
+    .infoJuego div{
+        max-width: 100%;
+        padding: 0 8px;
+        font-size: 0.9rem;
+    }
+    .tablaControles{
+        max-width: 100%;
+        padding: 0 8px;
+        font-size: 0.9rem;
+    }
+    footer{
+        flex-direction: column;
+        gap: 16px;
+    }
+}

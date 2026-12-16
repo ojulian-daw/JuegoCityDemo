@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Juego web de conducción lateral 2D desarrollado con JavaScript y Phaser 3. Conduce por la ciudad, completa los recados del juego y avanza las misiones.">
+    <link rel="canonical" href="">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:title" content="Demo juego | Conducir 2D Lateral">
+    <meta property="og:description" content="Demo juego web de conducción lateral 2D. Condude por la ciudad completando recados y completar misiones. Proyecto creado con JavaScript y Phaser 3.">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="">
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="estilos/main.css">
+    <title>Versión de prueba | Juego City</title>
+</head>
+<body>
+    <header>
+        <h1>Juego City</h1>
+        <small>Versión de prueba</small>
+    </header>
+    <main>
+        <!-- contenedor botón para jugar -->
+        <div id="contenedorMenu">
+            <button id="startCity">A jugar</button>
+            <p>
+                Atención: Este juego es jugable solo para ordenadores debido a que requiere el uso del teclado; por lo tanto, no es posible jugar en dispositivos móviles.
+            </p>
+        </div>
+        <!-- contenedor que tendrá el juego -->
+        <div class="divCentra">
+            <!-- contenedor donde se crea el juego -->
+            <div class="contenedorCity" id="contenedorCity">
+
+            </div>
+        </div>
+        <div class="infoJuego">
+            <table class="tablaControles">
+                <thead>
+                    <tr>
+                        <th colspan="2">Controles</th>
+                    </tr>
+                    <tr>
+                        <td>Tecla</td>
+                        <td>Acción</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>&rightarrow;</td>
+                        <td>Conducir hacia delante</td>
+                    </tr>
+                    <tr>
+                        <td>&downarrow;</td>
+                        <td>Frenar</td>
+                    </tr>
+                    <tr>
+                        <td>&leftarrow;</td>
+                        <td>Conducir marcha atras</td>
+                    </tr>
+                    <tr>
+                        <td>V</td>
+                        <td>Conducir autómaticamente</td>
+                    </tr>
+                    <tr>
+                        <td>Z</td>
+                        <td>Pasar página de diálogo</td>
+                    </tr>
+                    <tr>
+                        <td>X</td>
+                        <td>Interactuar con objetivo de la mision</td>
+                    </tr>
+                    <tr>
+                        <td>C</td>
+                        <td>Interactuar con determinados edificios</td>
+                    </tr>
+                    <tr>
+                        <td>P</td>
+                        <td>Pausar el juego o renuadar</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div>
+                <p>
+                    Acerca del juego: Este es un juego creado para mejorar mis habilidades de programación con JavaScript y aprender a dominar mejor el framework Phaser 3.
+                </p>
+                <p>
+                    Conduce por la ciudad con tu camioneta o con el vehículo que prefieras. Completa diferentes encargos o misiones por la ciudad. Interactúa con los edificios o elementos interactivos del juego.
+                </p>
+            </div>
+        </div>
+        <div class="contPreguntas">
+            <h2>Preguntas frecuentes:</h2>
+            <p class="pregunta">
+                ¿Por qué no puedo jugar en mi móvil?
+            </p>
+            <p class="respuesta">
+                El juego requiere el uso del teclado para poder jugar, por lo tanto, no es posible jugar en dispositivos móviles.
+            </p>
+            <p class="pregunta">
+                ¿Por qué no puedo interactuar con algunos edificios?
+            </p>
+            <p class="respuesta">
+                Algunos edificios o elementos del juego no son interactivos, solo los que tienen un objetivo de misión o son interactivos.
+                (En algunos puedes interactuar con la tecla C como el garaje, el banco y otros).
+            </p>
+            <p class="pregunta">
+                ¿Por qué no logro avanzar más en el juego?
+            </p>
+            <p class="respuesta">
+                Si no ves objetivos, seguramente deberás recorrer un poco más en el juego; también es posible que tengas que cambiar de ciudad en cierto punto del juego.
+                <br>Recuerda que si has avanzado mucho, es posible que hayas terminda (ya que es un prototipo inicial del juego).
+            </p>
+        </div>
+        <div class="showImages">
+            <!-- galería de imágenes -->
+            <img src="images/captura-1.webp" alt="Juego city demo | image gameplay" loading="lazy">
+            <img src="images/captura-2.webp" alt="Juego city demo | image gameplay" loading="lazy">
+            <img src="images/captura-3.webp" alt="Juego city demo | image gameplay" loading="lazy">
+            <img src="images/captura-4.webp" alt="Juego city demo | image gameplay" loading="lazy">
+        </div>
+    </main>
+    <footer>
+        <div>
+            &copy<span id="mostrarYear"></span>
+        </div>
+        <div>
+            Juego City | Versión de prueba
+        </div>
+        <div>
+            Juego HTML | JavaScript | Phaser 3
+        </div>
+        <div>
+            <span><a href="politica.html" class="enlaceFoo">Política de privacidad</a></span>
+        </div>
+    </footer>
+    <script src="cityJs/phaser.min.js"></script>
+    <script src="cityJs/vehiculos.js"></script>
+    <script src="cityJs/mensajes.js"></script>
+    <script type="module" src="cityJs/mainCity.js"></script>
+    <script>
+        document.getElementById("mostrarYear").textContent=new Date().getFullYear();
+    </script>
+</body>
+</html>
