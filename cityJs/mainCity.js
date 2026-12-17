@@ -52,4 +52,7 @@ const btn=document.getElementById("startCity");
 btn.addEventListener("click", ()=>{
     if (!juego) juego=new Phaser.Game(config);
     document.getElementById("contenedorMenu").style.display="none";
+    document.getElementById("contenedorCity").scrollIntoView({
+        behavior: "smooth", block: "center"
+    });
 });
